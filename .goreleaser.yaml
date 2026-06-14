@@ -16,9 +16,9 @@ before:
     - go mod download
 
 builds:
-  - id: algorithmvisualizer
-    binary: algorithmvisualizer
-    main: ./cmd/algorithmvisualizer
+  - id: algvis
+    binary: algvis
+    main: ./cmd/algvis
     env:
       - CGO_ENABLED=0
     flags:
